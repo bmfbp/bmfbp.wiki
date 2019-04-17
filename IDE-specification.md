@@ -20,6 +20,7 @@ The IDE must be able to:
 1. User is able to specify which commit of a Component to use.
 1. User is able to put comments on the diagram (represented by some shape other than a rectangle).
 1. Support for StateCharts
+1. IDE allows users to define templates for Part alias mappings.
 
 # Aspects to address
 
